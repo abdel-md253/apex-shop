@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX-SHOP | Basketball &amp; Sneakers à Djibouti (Pointures 43–45)</title>
+  <meta name="description" content="APEX-SHOP à Djibouti : chaussures de basketball et sneakers pointures 43 à 45, de 5 000 à 9 000 FDJ. Commande directe WhatsApp au +253 77282027, paiement Wafii, CAC ou espèces.">
+  <meta name="keywords" content="APEX-SHOP, sneakers Djibouti, chaussures basketball Djibouti, pointure 43, pointure 44, pointure 45, Li-Ning, Kyrie, LeBron, Wafii, CAC">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="APEX-SHOP | Basketball &amp; Sneakers à Djibouti">
+  <meta property="og:description" content="Catalogue de chaussures de basketball et sneakers à Djibouti. Pointures 43–45, tarifs 5 000 – 9 000 FDJ, commande WhatsApp +253 77282027.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <a href="#" class="brand">
+      <img src="logo.png" alt="Logo APEX-SHOP Djibouti" class="logo-img">
+      <span>APEX-SHOP</span>
+    </a>
+    <nav class="nav">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#generation">Sélection</a>
+      <a href="#engagements">Engagements</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="cart-trigger" onclick="toggleCart()">
+        PANIER (<span id="cart-count">0</span>)
+      </button>
+      <a href="https://wa.me/25377282027?text=Bonjour%20APEX-SHOP%20(+253%2077282027),%20je%20souhaite%20des%20infos%20sur%20vos%20paires." target="_blank" rel="noopener noreferrer" class="cta-top">WHATSAPP ↗</a>
+    </div>
+  </header>
+
+  <!-- HERO ÉDITORIAL -->
+  <section class="hero-editorial">
+    <div class="hero-left">
+      <p class="eyebrow">DJIBOUTI • POINTURES 43–45 • 5 000 – 9 000 FDJ</p>
+      <h1 class="display-title">DOMINER<br>CHAQUE<br>TERRAIN</h1>
+      <p class="hero-sub">
+        CHAUSSURES DE BASKETBALL &amp; SNEAKERS CONÇUES POUR LES JOUEURS QUI NE FONT AUCUN COMPROMIS.
+      </p>
+      <a href="#catalogue" class="btn-light">VOIR LE CATALOGUE <span>→</span></a>
+    </div>
+
+    <div class="hero-right">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&amp;fit=crop&w=1000&q=80" alt="Joueur de basketball sur le terrain à Djibouti" class="hero-photo">
+      <div class="featured-drop">
+        <span class="drop-tag">SÉLECTION PHARE</span>
+        <div class="drop-row">
+          <div>
+            <strong>APEX COURT PRO</strong>
+            <small>Tailles 43 – 45</small>
+          </div>
+          <span class="drop-price">8 500 FDJ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME-DAY ESSENTIALS / CATALOGUE -->
+  <section id="catalogue" class="section-block">
+    <div class="section-split">
+      <div class="split-intro">
+        <h2 class="section-display">ESSENTIELS<br>DU MATCH</h2>
+        <p class="muted-copy">
+          MODÈLES SÉLECTIONNÉS POUR LE PARQUET ET LA RUE À DJIBOUTI. PRIX CLAIRS EN FDJ, RÉSERVATION DIRECTE WHATSAPP.
+        </p>
+        <div class="filter-bar">
+          <button type="button" class="f-btn active" onclick="filterPairs('all', this)">TOUTES</button>
+          <button type="button" class="f-btn" onclick="filterPairs('43', this)">43</button>
+          <button type="button" class="f-btn" onclick="filterPairs('44', this)">44</button>
+          <button type="button" class="f-btn" onclick="filterPairs('45', this)">45</button>
+        </div>
+      </div>
+
+      <!-- Généré automatiquement depuis le tableau PRODUCTS -->
+      <div class="cards-3" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <!-- BUILT FOR THE NEXT GENERATION -->
+  <section id="generation" class="section-block border-top">
+    <div class="gen-top">
+      <h2 class="section-display">CONÇU POUR LA<br>NOUVELLE GÉNÉRATION</h2>
+      <div class="gen-right">
+        <p class="muted-copy">
+          SÉLECTION 100 PAIRES POINTURES 43 À 45, TARIFS 5 000 À 9 000 FDJ, ALLIANT TENUE SUR LE TERRAIN ET STYLE URBAIN À DJIBOUTI.
+        </p>
+        <button type="button" class="btn-light" onclick="toggleCart()">OUVRIR MON PANIER <span>↗</span></button>
+      </div>
+    </div>
+
+    <div class="cards-2">
+      <div class="banner-box bg-red">
+        <span class="sq-btn light-sq">↗</span>
+        <div class="banner-caption">
+          <h3>POINTURES 43 – 45</h3>
+          <p>Disponibilité ciblée sur les grandes pointures</p>
+        </div>
+      </div>
+      <div class="banner-box bg-slate">
+        <span class="sq-btn light-sq">↗</span>
+        <div class="banner-caption">
+          <h3>5 000 – 9 000 FDJ</h3>
+          <p>Tarifs directs adaptés au marché local</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NO SHORTCUTS / 4 PILIERS -->
+  <section id="engagements" class="section-block border-top center-head">
+    <h2 class="section-display">SANS COMPROMIS</h2>
+    <p class="muted-copy centered-p">
+      UNE SÉLECTION SOIGNÉE ET UN PARCOURS SIMPLE POUR COMMANDER FACILEMENT À DJIBOUTI-VILLE.
+    </p>
+
+    <div class="pillars-4">
+      <div class="pillar">
+        <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Contrôle qualité des chaussures de basketball">
+        <h4>QUALITÉ CONTRÔLÉE</h4>
+        <p>Finitions, coutures et semelles vérifiées avant mise en vente.</p>
+      </div>
+      <div class="pillar">
+        <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Pointures 43 à 45 disponibles">
+        <h4>POINTURES 43 – 45</h4>
+        <p>Un stock pensé pour les basketteurs et amateurs de streetwear.</p>
+      </div>
+      <div class="pillar">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Commande rapide sur WhatsApp à Djibouti">
+        <h4>COMMANDE WHATSAPP</h4>
+        <p>Réservation directe au +253 77282027 et remise sur Djibouti-Ville.</p>
+      </div>
+      <div class="pillar">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Paiement Wafii, CAC et espèces à Djibouti">
+        <h4>WAFII, CAC &amp; ESPÈCES</h4>
+        <p>Paiement mobile local simple ou règlement à la remise.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>APEX-SHOP DJIBOUTI • WHATSAPP : +253 77282027 • POINTURES 43–45 • 5 000 – 9 000 FDJ • WAFII &amp; CAC</p>
+  </footer>
+
+  <!-- BOUTON FLOTTANT PANIER -->
+  <button type="button" class="floating-cart-btn" onclick="toggleCart()">
+    Panier (<span id="floating-count">0</span>)
+  </button>
+
+  <!-- TIROIR MINI-PANIER WHATSAPP -->
+  <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Mini panier">
+    <div class="cart-header">
+      <h3>MON PANIER APEX-SHOP</h3>
+      <button type="button" class="close-cart" onclick="toggleCart()">✕</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+      <p class="empty-cart">Votre panier est vide. Ajoutez une paire pour commander.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>TOTAL ESTIMÉ</span>
+        <strong id="cart-total">0 FDJ</strong>
+      </div>
+      <p class="cart-payment-note">Paiement : Wafii, CAC ou Espèces • WhatsApp : +253 77282027</p>
+      <a id="whatsapp-checkout-link" href="https://wa.me/25377282027" target="_blank" rel="noopener noreferrer" class="whatsapp-order-btn" onclick="return handleCheckoutClick(event)">
+        COMMANDER SUR WHATSAPP ↗
+      </a>
+      <button type="button" class="clear-cart-btn" onclick="clearCart()">Vider le panier</button>
+    </div>
+  </aside>
+
+  <script>
+    const WHATSAPP_NUMBER = '25377282027';
+
+    // =========================================================================
+    // TABLEAU DES PRODUITS : modifie uniquement ce bloc pour gérer ton catalogue
+    // sizes : tableau des pointures dispo (ex. [43, 44, 45] ou [43, 45])
+    // bgClass : 'bg-red' | 'bg-dark-card' | 'bg-warm' | 'bg-slate'
+    // available : true pour afficher, false pour masquer temporairement
+    // =========================================================================
+   const PRODUCTS = [
+      {
+        id: 'ja-split-court',
+        name: 'JA SPLIT ORANGE / VERT',
+        badge: 'NOUVEAUTÉ',
+        price: 7500,
+        sizes: [43, 44, 45],
+        bgClass: 'bg-warm',
+        image: 'images/jashoes.jpg',
+        alt: 'Chaussure de basketball Ja orange et vert clair pointures 43 44 45 à Djibouti',
+        available: true
+      },
+      {
+        id: 'lebron-blue-pink',
+        name: 'LEBRON BLUE / PINK EDITION',
+        badge: 'BEST SELLER',
+        price: 8500,
+        sizes: [43, 44],
+        bgClass: 'bg-slate',
+        image: 'images/lebronshoe.jpg',
+        alt: 'Chaussure basketball LeBron bleue et rose pointures 43 44 à Djibouti',
+        available: true
+      },
+      {
+        id: 'kyrie-boston-clover',
+        name: 'KYRIE BOSTON WHITE / GREEN',
+        badge: 'LIMITÉ',
+        price: 8000,
+        sizes: [44, 45],
+        bgClass: 'bg-dark-card',
+        image: 'images/kyrieboston.jpg',
+        alt: 'Sneaker Kyrie blanche et verte pointures 44 45 à Djibouti',
+        available: true
+      }
+    ];
+    let activeSizeFilter = 'all';
+    let cart = [];
+
+    function formatFDJ(amount) {
+      return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FDJ';
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const filtered = PRODUCTS.filter(p => {
+        if (!p.available) return false;
+        if (activeSizeFilter === 'all') return true;
+        return p.sizes.includes(Number(activeSizeFilter));
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '<p class="empty-cart">Aucune paire disponible pour cette pointure pour le moment.</p>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(product => {
+        const sizeOptions = product.sizes
+          .map(sz => `<option value="${sz}">${sz}</option>`)
+          .join('');
+
+        return `
+          <article class="card-item" data-id="${product.id}">
+            <div class="card-media ${product.bgClass}">
+              <span class="pill-tag">${product.badge}</span>
+              <img src="${product.image}" alt="${product.alt}">
+            </div>
+            <div class="card-body">
+              <div class="card-foot">
+                <div>
+                  <h3>${product.name}</h3>
+                  <p class="card-price">${formatFDJ(product.price)}</p>
+                </div>
+                <select class="size-select" aria-label="Choisir la pointure">
+                  ${sizeOptions}
+                </select>
+              </div>
+              <button type="button" class="add-cart-btn" onclick="addToCartFromCard(this, '${product.id}')">
+                AJOUTER AU PANIER +
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function filterPairs(size, btn) {
+      activeSizeFilter = size;
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderCatalog();
+    }
+
+    function addToCartFromCard(btn, productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const card = btn.closest('.card-item');
+      const select = card ? card.querySelector('.size-select') : null;
+      const size = select ? Number(select.value) : product.sizes[0];
+
+      const existing = cart.find(item => item.id === product.id && item.size === size);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          size,
+          qty: 1
+        });
+      }
+
+      renderCart();
+      openCart();
+    }
+
+    function changeQty(index, delta) {
+      if (!cart[index]) return;
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      renderCart();
+    }
+
+    function clearCart() {
+      cart = [];
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cart-items');
+      const totalEl = document.getElementById('cart-total');
+      const countEl = document.getElementById('cart-count');
+      const floatingEl = document.getElementById('floating-count');
+      const waLink = document.getElementById('whatsapp-checkout-link');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      countEl.textContent = totalQty;
+      floatingEl.textContent = totalQty;
+      totalEl.textContent = formatFDJ(totalPrice);
+
+      if (cart.length === 0) {
+        container.innerHTML = '<p class="empty-cart">Votre panier est vide. Ajoutez une paire pour commander.</p>';
+        waLink.href = `https://wa.me/${WHATSAPP_NUMBER}`;
+        return;
+      }
+
+      container.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item">
+          <div class="cart-item-top">
+            <div>
+              <strong>${item.name}</strong>
+              <div class="cart-meta">Pointure : ${item.size} • ${formatFDJ(item.price)} / paire</div>
+            </div>
+            <button type="button" class="remove-item" onclick="removeItem(${idx})">✕</button>
+          </div>
+          <div class="cart-item-bottom">
+            <div class="qty-controls">
+              <button type="button" onclick="changeQty(${idx}, -1)">-</button>
+              <span>${item.qty}</span>
+              <button type="button" onclick="changeQty(${idx}, 1)">+</button>
+            </div>
+            <strong class="item-subtotal">${formatFDJ(item.price * item.qty)}</strong>
+          </div>
+        </div>
+      `).join('');
+
+      const lines = [
+        'Bonjour APEX-SHOP, je souhaite commander :',
+        ''
+      ];
+      cart.forEach(item => {
+        lines.push(`• ${item.name} — Pointure ${item.size} x${item.qty} (${formatFDJ(item.price * item.qty)})`);
+      });
+      lines.push('');
+      lines.push(`Total : ${formatFDJ(totalPrice)}`);
+      lines.push('Paiement souhaité : Wafii / CAC / Espèces');
+
+      waLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+    }
+
+    function handleCheckoutClick(e) {
+      if (cart.length === 0) {
+        e.preventDefault();
+        alert('Ajoutez au moins une paire au panier avant de commander sur WhatsApp.');
+        return false;
+      }
+      return true;
+    }
+
+    function openCart() {
+      document.getElementById('cart-overlay').classList.add('open');
+      document.getElementById('cart-drawer').classList.add('open');
+    }
+
+    function toggleCart() {
+      document.getElementById('cart-overlay').classList.toggle('open');
+      document.getElementById('cart-drawer').classList.toggle('open');
+    }
+
+    renderCatalog();
+    renderCart();
+  </script>
+</body>
+</html>
